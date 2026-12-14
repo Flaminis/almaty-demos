@@ -1,0 +1,74 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tynys Studio · Тыныс — сайты для бизнеса в Алматы</title><meta name="description" content="Tynys Studio (Тыныс) — небольшая веб-студия в Алматы. Делаем красивые одностраничные сайты для салонов красоты и автосервисов."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;1,500&display=swap" rel="stylesheet"><style>
+:root{--bg:#0c0d11;--bg2:#12141b;--card:#171a23;--ink:#f3f4f8;--mut:#9aa2b4;--acc:#d8b26a;--line:#242938}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Manrope,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{width:min(1180px,100% - 40px);margin:0 auto}a{color:inherit}
+.nav{position:sticky;top:0;z-index:40;background:rgba(12,13,17,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;padding:16px 0}
+.logo{font-weight:800;font-size:22px;text-decoration:none;letter-spacing:.02em}.logo span{color:var(--acc)}.logo small{font-weight:500;color:var(--mut);font-size:14px;margin-left:8px}
+.nav nav{display:flex;gap:28px;font-size:14px}.nav nav a{text-decoration:none;color:var(--mut)}.nav nav a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:14px 26px;border-radius:999px;font-weight:700;text-decoration:none;transition:.25s}
+.btn.p{background:var(--acc);color:#141414}.btn.p:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(216,178,106,.3)}
+.btn.g{border:1px solid var(--line);color:var(--ink)}
+.hero{padding:110px 0 80px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;width:700px;height:700px;border-radius:50%;background:radial-gradient(circle,rgba(216,178,106,.16),transparent 65%);right:-200px;top:-260px}
+.kicker{color:var(--acc);font-size:13px;letter-spacing:.22em;text-transform:uppercase;font-weight:700}
+h1{font-size:clamp(42px,6.4vw,82px);line-height:1.04;margin:18px 0 22px;font-weight:800;letter-spacing:-.02em;max-width:900px}
+h1 em{font-family:'Playfair Display',serif;font-style:italic;font-weight:500;color:var(--acc)}
+.hero p{color:var(--mut);font-size:19px;max-width:620px;margin:0 0 34px}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+section{padding:90px 0}
+h2{font-size:clamp(32px,4vw,50px);margin:0 0 14px;letter-spacing:-.02em}
+.sub{color:var(--mut);max-width:620px;margin:0 0 46px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:26px}
+.item{background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;text-decoration:none;transition:.3s;display:block}
+.item:hover{transform:translateY(-6px);border-color:rgba(216,178,106,.5);box-shadow:0 24px 60px rgba(0,0,0,.4)}
+.item .pic{position:relative;overflow:hidden;aspect-ratio:16/10}
+.item .pic img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .7s}
+.item:hover .pic img{transform:scale(1.04)}
+.item .tag{position:absolute;left:16px;top:16px;background:rgba(0,0,0,.6);backdrop-filter:blur(6px);border-radius:999px;padding:6px 12px;font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.item .meta{display:flex;justify-content:space-between;align-items:center;padding:20px 22px;gap:12px}
+.item b{font-size:19px}.item small{display:block;color:var(--mut);font-size:14px}
+.item .go{color:var(--acc);font-weight:700;white-space:nowrap}
+.prices{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.pr{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:34px 30px;display:flex;flex-direction:column}
+.pr.hot{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc) inset}
+.pr h3{margin:0 0 6px;font-size:24px}.pr .amt{font-size:38px;font-weight:800;margin:12px 0 2px}.pr .mo{color:var(--mut);margin-bottom:18px}
+.pr ul{list-style:none;padding:0;margin:0 0 26px;color:#cdd2dd}.pr li{padding:8px 0 8px 26px;position:relative;border-bottom:1px solid var(--line)}
+.pr li::before{content:"✓";position:absolute;left:0;color:var(--acc)}
+.pr .btn{margin-top:auto;justify-content:center}
+.note{color:var(--mut);font-size:14px;margin-top:22px}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.step{border-top:2px solid var(--acc);padding-top:18px}.step b{font-size:34px;color:var(--acc);display:block}.step h3{margin:6px 0;font-size:19px}.step p{color:var(--mut);margin:0;font-size:15px}
+.contact{background:var(--bg2);border:1px solid var(--line);border-radius:28px;padding:60px 50px;display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap}
+.contact h2{margin:0 0 8px}.contact p{margin:0;color:var(--mut)}
+footer{padding:40px 0;color:var(--mut);font-size:14px;margin-top:80px}
+footer{border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media(max-width:900px){.grid,.prices{grid-template-columns:1fr}.steps{grid-template-columns:1fr 1fr}.nav nav{display:none}}
+@media(max-width:560px){.steps{grid-template-columns:1fr}.hero{padding:70px 0 50px}.contact{padding:40px 26px}.btn{width:100%;justify-content:center}}
+</style></head><body>
+<header class="nav"><div class="wrap"><a class="logo" href="#top">Tynys<span>.</span><small>Тыныс</small></a><nav><a href="#work">Работы</a><a href="#prices">Цены</a><a href="#process">Как работаем</a><a href="#contact">Контакты</a></nav><a class="btn p" style="padding:10px 20px" href="https://wa.me/{STUDIO_WHATSAPP}">Написать</a></div></header>
+<div class="hero" id="top"><div class="wrap"><div class="kicker">Веб-студия · Алматы</div><h1>Сайты, которые <em>приводят клиентов</em> в салон и сервис</h1><p>Tynys Studio (Тыныс) делает аккуратные одностраничные сайты для салонов красоты, студий и автосервисов Алматы. Сначала показываем готовый пример для вашего бизнеса — потом решаете вы.</p><div class="btns"><a class="btn p" href="https://wa.me/{STUDIO_WHATSAPP}">Написать в WhatsApp</a><a class="btn g" href="#work">Посмотреть работы</a></div></div></div>
+<section id="work"><div class="wrap"><div class="kicker">Портфолио</div><h2>Демо-сайты для бизнеса Алматы</h2><p class="sub">Примеры, собранные по открытым данным. Каждый сделан под свой бизнес: для салонов — мягкий и элегантный стиль, для автосервисов — тёмный и дерзкий.</p>
+<div class="grid">
+<a class="item" href="../manon-beauty/"><div class="pic"><img src="img/manon-beauty.jpg" alt="Manon beauty salon" loading="lazy"><span class="tag">Красота</span></div><div class="meta"><div><b>Manon beauty salon</b><small>Салон красоты · Аль-Фараби</small></div><span class="go">Открыть →</span></div></a>
+<a class="item" href="../lash-mollyy/"><div class="pic"><img src="img/lash-mollyy.jpg" alt="Lash Mollyy" loading="lazy"><span class="tag">Красота</span></div><div class="meta"><div><b>Lash Mollyy</b><small>Студия красоты · Сатпаева</small></div><span class="go">Открыть →</span></div></a>
+<a class="item" href="../eyeshine/"><div class="pic"><img src="img/eyeshine.jpg" alt="Eyeshine" loading="lazy"><span class="tag">Красота</span></div><div class="meta"><div><b>Eyeshine</b><small>Ресницы и брови · Абая</small></div><span class="go">Открыть →</span></div></a>
+<a class="item" href="../bolatova-beauty/"><div class="pic"><img src="img/bolatova-beauty.jpg" alt="Bolatova beauty" loading="lazy"><span class="tag">Красота</span></div><div class="meta"><div><b>Bolatova beauty</b><small>Салон красоты · Шугыла</small></div><span class="go">Открыть →</span></div></a>
+<a class="item" href="../happy-momys/"><div class="pic"><img src="img/happy-momys.jpg" alt="Happy momys" loading="lazy"><span class="tag">Красота</span></div><div class="meta"><div><b>Happy momys</b><small>Студия ногтей · Манаса</small></div><span class="go">Открыть →</span></div></a>
+<a class="item" href="../atom-service/"><div class="pic"><img src="img/atom-service.jpg" alt="Atom Service" loading="lazy"><span class="tag">Авто</span></div><div class="meta"><div><b>Atom Service</b><small>Автосервис · Аймауытова</small></div><span class="go">Открыть →</span></div></a>
+<a class="item" href="../service-kentoff/"><div class="pic"><img src="img/service-kentoff.jpg" alt="Service Kentoff" loading="lazy"><span class="tag">Авто</span></div><div class="meta"><div><b>Service Kentoff</b><small>Автосервис · Жарокова</small></div><span class="go">Открыть →</span></div></a>
+<a class="item" href="../fors-energy/"><div class="pic"><img src="img/fors-energy.jpg" alt="Fors Energy" loading="lazy"><span class="tag">Авто</span></div><div class="meta"><div><b>Fors Energy</b><small>Автосервис · Розыбакиева</small></div><span class="go">Открыть →</span></div></a>
+<a class="item" href="../dinamo-shinomontazh/"><div class="pic"><img src="img/dinamo-shinomontazh.jpg" alt="Dinamo" loading="lazy"><span class="tag">Авто</span></div><div class="meta"><div><b>Dinamo</b><small>Шиномонтаж 24/7 · Наурызбай батыра</small></div><span class="go">Открыть →</span></div></a>
+<a class="item" href="../zx1-shinomontazh/"><div class="pic"><img src="img/zx1-shinomontazh.jpg" alt="ZX1" loading="lazy"><span class="tag">Авто</span></div><div class="meta"><div><b>ZX1</b><small>Шиномонтаж · Байтурсынова</small></div><span class="go">Открыть →</span></div></a>
+</div></div></section>
+<section id="prices" style="padding-top:0"><div class="wrap"><div class="kicker">Цены</div><h2>Понятные тарифы</h2><p class="sub">Без скрытых платежей. Цены указаны в тенге.</p>
+<div class="prices">
+<div class="pr"><h3>Старт</h3><div class="amt">60 000 ₸</div><div class="mo">+ 4 000 ₸ / месяц</div><ul><li>Одностраничный сайт под телефон</li><li>Услуги, отзывы, карта</li><li>Кнопки WhatsApp и «Позвонить»</li><li>Хостинг, домен .kz, мелкие правки</li></ul><a class="btn g" href="https://wa.me/{STUDIO_WHATSAPP}">Обсудить</a></div>
+<div class="pr hot"><h3>Стандарт</h3><div class="amt">110 000 ₸</div><div class="mo">+ 15 000 ₸ / месяц</div><ul><li>Всё из тарифа «Старт»</li><li>Ваш прайс и фотографии</li><li>Оформление карточек 2ГИС и Google</li><li>Форма заявки и базовое SEO</li><li>Поддержка и обновление прайса</li></ul><a class="btn p" href="https://wa.me/{STUDIO_WHATSAPP}">Обсудить</a></div>
+<div class="pr"><h3>Рост</h3><div class="amt">170 000 ₸</div><div class="mo">+ 35 000 ₸ / месяц</div><ul><li>Всё из тарифа «Стандарт»</li><li>Онлайн-запись</li><li>Сбор отзывов</li><li>Ежемесячный отчёт по заявкам</li><li>Ведение карточек</li></ul><a class="btn g" href="https://wa.me/{STUDIO_WHATSAPP}">Обсудить</a></div>
+</div><p class="note">Точную стоимость называем после короткого разговора — зависит от объёма услуг и материалов.</p></div></section>
+<section id="process" style="padding-top:0"><div class="wrap"><div class="kicker">Как работаем</div><h2>Четыре шага</h2><p class="sub"></p><div class="steps"><div class="step"><b>01</b><h3>Пример</h3><p>Готовим демо-страницу для вашего бизнеса и присылаем ссылку.</p></div><div class="step"><b>02</b><h3>Разговор</h3><p>Обсуждаем услуги, фото, цены и пожелания.</p></div><div class="step"><b>03</b><h3>Доработка</h3><p>Делаем сайт за 2–3 дня и показываем результат.</p></div><div class="step"><b>04</b><h3>Запуск</h3><p>Публикуем на вашем домене и поддерживаем.</p></div></div></div></section>
+<section id="contact" style="padding-top:0"><div class="wrap"><div class="contact"><div><h2>Посмотрим, как может выглядеть ваш сайт?</h2><p>Напишите нам в WhatsApp — Артур из Tynys Studio ответит и пришлёт пример.</p></div><a class="btn p" href="https://wa.me/{STUDIO_WHATSAPP}">Написать в WhatsApp</a></div></div></section>
+<footer><div class="wrap"><div>© Tynys Studio · Тыныс · Алматы</div><div>Демо-версия сайта студии. Портфолио — демонстрационные примеры.</div></div></footer>
+</body></html>

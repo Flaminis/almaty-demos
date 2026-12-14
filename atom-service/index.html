@@ -1,0 +1,131 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="robots" content="noindex, nofollow"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Atom Service — Алматы</title><meta name="description" content="Atom Service: Сначала диагностика — потом ремонт. Объясняем, что и зачем чинить, и работаем в срок."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"><style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}a{color:inherit}
+.wrap{width:min(1180px,100% - 40px);margin:0 auto}
+.ic{width:26px;height:26px}
+.stars{position:relative;display:inline-block;font-size:18px;letter-spacing:3px;line-height:1;color:rgba(140,140,140,.35)}
+.stars::before{content:"★★★★★"}
+.stars-fill{position:absolute;left:0;top:0;overflow:hidden;white-space:nowrap;color:#e8b23a}
+.stars-fill::before{content:"★★★★★";letter-spacing:3px}
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .8s cubic-bezier(.2,.7,.2,1),transform .8s cubic-bezier(.2,.7,.2,1)}
+.reveal.in{opacity:1;transform:none}
+.fab{position:fixed;right:18px;bottom:18px;z-index:60;width:60px;height:60px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 10px 30px rgba(37,211,102,.45);transition:transform .25s}
+.fab:hover{transform:scale(1.07)}.fab svg{width:32px;height:32px}
+.fab::after{content:"";position:absolute;inset:0;border-radius:50%;border:2px solid #25d366;animation:pulse 2.4s ease-out infinite}
+@keyframes pulse{0%{transform:scale(1);opacity:.7}100%{transform:scale(1.5);opacity:0}}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 28px;border-radius:999px;font-weight:600;text-decoration:none;transition:transform .25s,box-shadow .25s,background .25s;white-space:nowrap}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:20px;height:20px}
+.map iframe{width:100%;height:100%;border:0;display:block}
+@media (prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}.fab::after{animation:none}html{scroll-behavior:auto}}
+
+:root{--bg:#0b0d12;--bg2:#11141b;--card:#151923;--ink:#f1f3f7;--mut:#98a1b3;--acc:#2f7bff;--acc2:#7fb0ff;--line:#232938;--disp:'Oswald',Impact,sans-serif}
+body{background:var(--bg);color:var(--ink);font:16px/1.65 Inter,system-ui,sans-serif}
+h1,h2,h3,.disp{font-family:var(--disp);font-weight:700;text-transform:uppercase;letter-spacing:.01em}
+.nav{position:fixed;inset:0 0 auto 0;z-index:50;padding:22px 0;transition:.3s;border-bottom:1px solid transparent}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-family:var(--disp);font-weight:700;font-size:26px;text-decoration:none;letter-spacing:.06em;display:flex;align-items:center;gap:10px}
+.logo::before{content:"";width:12px;height:12px;background:var(--acc);transform:skewX(-18deg);display:inline-block}
+.nav nav{display:flex;gap:30px;font-size:13px;letter-spacing:.14em;text-transform:uppercase}
+.nav nav a{text-decoration:none;color:var(--mut)}.nav nav a:hover{color:var(--ink)}
+.nav .cta{padding:11px 20px;background:var(--acc);color:#0a0a0a;text-decoration:none;font-weight:700;font-size:14px;clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%)}
+.nav.scrolled{background:rgba(10,10,12,.85);backdrop-filter:blur(12px);padding:12px 0;border-color:var(--line)}
+.hero{position:relative;min-height:100svh;display:flex;align-items:center;overflow:hidden}
+.hero .bg{position:absolute;inset:0;background:url('img/1625047509168-a7026f36de04.jpg') center/cover no-repeat;transform:scale(1.06);animation:kb 14s ease-out forwards}
+@keyframes kb{to{transform:scale(1)}}
+.hero .ov{position:absolute;inset:0;background:linear-gradient(90deg,var(--bg) 0%,rgba(0,0,0,.55) 55%,rgba(0,0,0,.25)),linear-gradient(0deg,var(--bg),transparent 35%)}
+.hero .grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.035) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.035) 1px,transparent 1px);background-size:56px 56px;mask-image:linear-gradient(90deg,#000,transparent 70%)}
+.hero .wrap{position:relative;padding:150px 0 100px}
+.kicker{display:inline-flex;align-items:center;gap:12px;font-size:13px;letter-spacing:.24em;text-transform:uppercase;color:var(--acc2);margin-bottom:20px;font-weight:600}
+.kicker::before{content:"";width:38px;height:3px;background:var(--acc);transform:skewX(-18deg)}
+.hero h1{font-size:clamp(52px,8.4vw,116px);line-height:.98;margin:0 0 24px}
+.hero h1 em{display:block;font-style:normal;color:var(--acc)}
+.hero p.lead{font-size:19px;max-width:540px;margin:0 0 36px;color:#c9cfda}
+.hero .btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn{border-radius:4px}
+.btn.primary{background:var(--acc);color:#0a0a0a;font-weight:700}.btn.primary:hover{box-shadow:0 14px 34px color-mix(in srgb,var(--acc) 40%,transparent)}
+.btn.ghost{border:1px solid rgba(255,255,255,.35);color:#fff}
+.hero .stats{display:flex;gap:44px;margin-top:54px;flex-wrap:wrap}
+.hero .stats div b{font-family:var(--disp);font-size:40px;display:block;line-height:1}.hero .stats div span{color:var(--mut);font-size:14px;letter-spacing:.06em;text-transform:uppercase}
+section{padding:110px 0}
+.eyebrow{color:var(--acc);font-size:13px;letter-spacing:.24em;text-transform:uppercase;margin:0 0 14px;font-weight:600}
+h2{font-size:clamp(36px,4.8vw,62px);line-height:1.02;margin:0 0 18px}
+.sub{color:var(--mut);max-width:600px;margin:0}
+.head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:54px;flex-wrap:wrap}
+.feats{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:-60px;position:relative;z-index:5;background:var(--card);border:1px solid var(--line);border-top:3px solid var(--acc)}
+.feat{padding:30px 30px;display:flex;gap:18px;align-items:center;border-right:1px solid var(--line)}.feat:last-child{border:0}
+.feat .ico{width:54px;height:54px;background:color-mix(in srgb,var(--acc) 14%,transparent);color:var(--acc);display:grid;place-items:center;flex:none;clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%)}
+.feat b{display:block;font-family:var(--disp);font-size:22px;text-transform:uppercase;letter-spacing:.03em}.feat span{color:var(--mut);font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.card{position:relative;background:var(--card);border:1px solid var(--line);padding:32px 28px;transition:transform .35s,border-color .35s;overflow:hidden;display:flex;flex-direction:column;min-height:220px}
+.card::before{content:"";position:absolute;left:0;top:0;width:100%;height:3px;background:var(--acc);transform:scaleX(0);transform-origin:left;transition:transform .4s}
+.card:hover{transform:translateY(-5px);border-color:color-mix(in srgb,var(--acc) 50%,var(--line))}.card:hover::before{transform:scaleX(1)}
+.card .num{position:absolute;right:20px;top:14px;font-family:var(--disp);font-size:44px;color:rgba(255,255,255,.06);line-height:1}
+.card .ico{color:var(--acc);margin-bottom:20px}.card .ico svg{width:34px;height:34px}
+.card h3{font-size:24px;margin:0 0 6px;line-height:1.15}.card p{color:var(--mut);margin:0 0 16px;font-size:15px}
+.card .price{margin-top:auto;color:var(--acc2);font-weight:600;font-size:14px;letter-spacing:.1em;text-transform:uppercase}
+.pnote{color:var(--mut);font-size:14px;margin-top:26px}
+.about{display:grid;grid-template-columns:1fr 1.05fr;gap:70px;align-items:center}
+.about .ph{position:relative}
+.about .ph img{width:100%;aspect-ratio:4/3;object-fit:cover;filter:saturate(.85) contrast(1.05)}
+.about .ph::after{content:"";position:absolute;inset:18px -18px -18px 18px;border:2px solid var(--acc);z-index:-1}
+.about p{color:var(--mut);font-size:17px}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:40px}
+.gal figure{margin:0;overflow:hidden}.gal img{aspect-ratio:4/3;object-fit:cover;width:100%;transition:transform .6s;filter:saturate(.8)}.gal figure:hover img{transform:scale(1.05)}
+.reviews{background:var(--bg2);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.rhead{display:flex;align-items:center;gap:26px;margin-bottom:44px;flex-wrap:wrap}
+.rhead .big{font-family:var(--disp);font-size:92px;line-height:1;color:var(--acc)}
+.rcards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.rc{background:var(--card);border:1px solid var(--line);padding:32px 28px;border-left:3px solid var(--acc)}
+.rc h3{font-size:23px;margin:14px 0 8px}.rc p{color:var(--mut);margin:0}
+.contact{display:grid;grid-template-columns:1fr 1.2fr;gap:50px;align-items:stretch}
+.info .item{display:flex;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.info .item .ico{color:var(--acc);flex:none}.info .item small{display:block;color:var(--mut);font-size:12px;letter-spacing:.16em;text-transform:uppercase}
+.info .item b{font-weight:500;font-size:18px}
+.map{overflow:hidden;min-height:440px;border:1px solid var(--line)}
+.map iframe{filter:grayscale(1) invert(.9) contrast(.9) hue-rotate(180deg)}
+.band{position:relative;background:var(--acc);color:#0a0a0a;padding:64px 56px;display:flex;justify-content:space-between;align-items:center;gap:30px;flex-wrap:wrap;overflow:hidden}
+.band::after{content:"";position:absolute;right:-40px;top:-60px;width:260px;height:260px;border:26px solid rgba(0,0,0,.08);border-radius:50%}
+.band h2{margin:0 0 8px}.band p{margin:0;opacity:.8}
+.band .btn{background:#0a0a0a;color:#fff;position:relative;z-index:1}
+footer{padding:50px 0 40px;color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
+footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+footer .demo{background:var(--bg2);border:1px solid var(--line);padding:14px 18px;width:100%;font-size:13px}
+
+@media (max-width:1100px){.cards{grid-template-columns:repeat(3,1fr)!important}}
+@media (max-width:980px){.cards{grid-template-columns:repeat(2,1fr)!important}.about,.contact{grid-template-columns:1fr;gap:50px}.rcards{grid-template-columns:1fr}.feats{grid-template-columns:1fr;margin-top:-40px}.feat{border-right:0;border-bottom:1px solid var(--line)}
+.hero .wrap{grid-template-columns:1fr!important}.hero .panel{display:none}}
+@media (max-width:640px){.wrap{width:calc(100% - 36px)}.nav nav{display:none}.cards{grid-template-columns:1fr!important}section{padding:76px 0}.gal{grid-template-columns:1fr 1fr;gap:10px}.gal figure:last-child{display:none}
+.hero .wrap{padding:120px 0 70px}.hero p.lead{font-size:17px}.btn{padding:15px 22px;width:100%}.hero .btns{flex-direction:column;align-items:stretch;width:100%}.band{padding:40px 26px}.rhead .big{font-size:70px}.nav .cta{display:none}.hero .stats{gap:26px}.hero .stats div b{font-size:32px}.about .ph::after{inset:12px -12px -12px 12px}}
+</style></head><body>
+<header class="nav"><div class="wrap"><a class="logo" href="#top">ATOM</a>
+<nav><a href="#services">Услуги</a><a href="#about">О сервисе</a><a href="#reviews">Отзывы</a><a href="#contacts">Контакты</a></nav>
+<a class="cta" href="tel:+77474101462">+7 747 410-14-62</a></div></header>
+<div class="hero" id="top"><div class="bg"></div><div class="ov"></div><div class="grid"></div><div class="wrap"><div><span class="kicker">Автосервис · Алматы</span><h1>ДИАГНОСТИКА. <em>РЕМОНТ. РЕЗУЛЬТАТ.</em></h1><p class="lead">Сначала диагностика — потом ремонт. Объясняем, что и зачем чинить, и работаем в срок.</p><div class="btns"><a class="btn primary" href="https://wa.me/77474101462?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%28Atom%20Service%29"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.4-3c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.7 0 .5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.9-.8Z"/></svg>Записаться в WhatsApp</a><a class="btn ghost" href="tel:+77474101462"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg>Позвонить</a></div><div class="stats"><div><b>4.9</b><span>рейтинг 2ГИС</span></div><div><b>253</b><span>оценок</span></div></div></div></div></div>
+<div class="wrap"><div class="feats"><div class="feat reveal"><div class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg></div><div><b>Диагностика</b><span>сначала находим причину</span></div></div><div class="feat reveal"><div class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3Z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></svg></div><div><b>Честный подход</b><span>объясняем, что чинить</span></div></div><div class="feat reveal"><div class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></div><div><b>В срок</b><span>по отзывам клиентов</span></div></div></div></div>
+<section id="services"><div class="wrap"><div class="head reveal"><div><p class="eyebrow">Услуги</p><h2>Что мы делаем</h2></div><p class="sub">Позвоните или напишите — подскажем по работам, срокам и стоимости.</p></div>
+<div class="cards"><div class="card reveal"><span class="num">01</span><div class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/></svg></div><h3>Компьютерная диагностика</h3><p>Находим причину, а не следствие</p><div class="price">по запросу</div></div><div class="card reveal"><span class="num">02</span><div class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 9h3l2-2h5v2h3v3h2v4h-2v2H9l-2-2H5V9Z"/><path d="M11 4h4"/></svg></div><h3>Ремонт двигателя</h3><p>От диагностики до сборки</p><div class="price">по запросу</div></div><div class="card reveal"><span class="num">03</span><div class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9 7 7M17 17l2.1 2.1M4.9 19.1 7 17M17 7l2.1-2.1"/></svg></div><h3>Ремонт АКПП и КПП</h3><p>Коробки передач</p><div class="price">по запросу</div></div><div class="card reveal"><span class="num">04</span><div class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 16v-4l2-5h12l2 5v4"/><path d="M3 16h18v3H3z"/><circle cx="7" cy="19" r="1.5"/><circle cx="17" cy="19" r="1.5"/></svg></div><h3>Ремонт ходовой части</h3><p>Подвеска и амортизаторы</p><div class="price">по запросу</div></div><div class="card reveal"><span class="num">05</span><div class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10h9l3 3h4v5H4v-8Z"/><path d="M8 10V7h5v3"/><path d="M20 8c0 1-.8 1.6-1.4 1.6S17.4 9 17.4 8 18.6 5.8 18.6 5.8 20 7 20 8Z"/></svg></div><h3>Замена масла и ТО</h3><p>Плановое обслуживание</p><div class="price">по запросу</div></div><div class="card reveal"><span class="num">06</span><div class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="3"/><path d="M12 4v2M12 18v2M4 12h2M18 12h2"/></svg></div><h3>Тормозная система</h3><p>Колодки, диски, жидкость</p><div class="price">по запросу</div></div><div class="card reveal"><span class="num">07</span><div class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="18" height="11" rx="2"/><path d="M7 4v3M17 4v3M8 12.5h3M9.5 11v3M14 12.5h3"/></svg></div><h3>Автоэлектрика</h3><p>Стартеры, генераторы, проводка</p><div class="price">по запросу</div></div><div class="card reveal"><span class="num">08</span><div class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5L3 17.6 6.4 21l6.3-6.3a4 4 0 0 0 5-5.4l-2.6 2.6-2.4-.6-.6-2.4 2.6-2.6Z"/></svg></div><h3>Замена ГРМ</h3><p>Ремень и ролики</p><div class="price">по запросу</div></div><div class="card reveal"><span class="num">09</span><div class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3s6 6.6 6 11a6 6 0 0 1-12 0c0-4.4 6-11 6-11Z"/></svg></div><h3>Чистка форсунок</h3><p>Промывка инжектора</p><div class="price">по запросу</div></div></div>
+<p class="pnote">Стоимость зависит от автомобиля и объёма работ. Уточните по телефону или в WhatsApp.</p></div></section>
+<section id="about" style="padding-top:0"><div class="wrap about"><div class="reveal"><p class="eyebrow">О сервисе</p><h2>Atom Service</h2><p>Автосервис полного цикла: диагностика, ремонт двигателя, коробки, ходовой, электрики и плановое ТО. Есть оплата картой.</p>
+<div class="gal"><figure><img src="img/1486262715619-67b85e0b08d3.jpg" alt="" loading="lazy"></figure><figure><img src="img/1486496572940-2bb2341fdbdf.jpg" alt="" loading="lazy"></figure><figure><img src="img/1530046339160-ce3e530c7d2f.jpg" alt="" loading="lazy"></figure></div></div>
+<div class="ph reveal"><img src="img/1615906655593-ad0386982a0f.jpg" alt=""></div></div></section>
+<section id="reviews" class="reviews"><div class="wrap"><div class="rhead reveal"><div class="big">4.9</div><div><span class="stars" aria-label="4.9 из 5"><span class="stars-fill" style="width:98%"></span></span><div style="color:var(--mut);margin-top:6px">253 оценок на 2ГИС · 5.0 на Яндекс Картах (35 оценок)</div></div><div style="margin-left:auto"><p class="eyebrow" style="margin:0">Отзывы</p><h2 style="margin:0">Что говорят клиенты</h2></div></div>
+<div class="rcards"><div class="rc reveal"><span class="stars" aria-label="4.9 из 5"><span class="stars-fill" style="width:98%"></span></span><h3>Понятная диагностика</h3><p>Клиенты пишут, что мастера сначала делают диагностику и понятно объясняют, что и зачем ремонтировать.</p></div><div class="rc reveal"><span class="stars" aria-label="4.9 из 5"><span class="stars-fill" style="width:98%"></span></span><h3>Сроки и цены</h3><p>Отмечают соблюдение сроков, адекватные цены и чистый, вежливый сервис.</p></div><div class="rc reveal"><span class="stars" aria-label="4.9 из 5"><span class="stars-fill" style="width:98%"></span></span><h3>Яндекс Карты</h3><p>5.0 по 35 оценкам на Яндекс Картах.</p></div></div>
+<p style="margin-top:30px"><a href="https://2gis.kz/almaty/firm/70000001089188074" style="color:var(--acc);font-weight:600;text-decoration:none">Все отзывы на 2ГИС →</a></p></div></section>
+<section id="contacts"><div class="wrap"><div class="head reveal"><div><p class="eyebrow">Контакты</p><h2>Как нас найти</h2></div></div>
+<div class="contact"><div class="info reveal">
+<div class="item"><span class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6 7-11a7 7 0 0 0-14 0c0 5 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg></span><div><small>Адрес</small><b>ул. Аймауытова, 38А, Алматы</b></div></div>
+<div class="item"><span class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span><div><small>Часы работы</small><b>до 18:00</b></div></div>
+<div class="item"><span class="ico"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg></span><div><small>Телефон</small><b><a href="tel:+77474101462" style="text-decoration:none">+7 747 410-14-62</a></b></div></div>
+<div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:28px"><a class="btn" style="background:#25d366;color:#06351a" href="https://wa.me/77474101462?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%28Atom%20Service%29"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.4-3c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.7 0 .5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.9-.8Z"/></svg>Написать в WhatsApp</a><a class="btn" style="border:1px solid var(--acc);color:var(--acc)" href="tel:+77474101462">Позвонить</a></div>
+<p style="margin-top:18px"><a href="https://www.google.com/maps/search/?api=1&query=Atom%20Service%2C%20%D1%83%D0%BB.%20%D0%90%D0%B9%D0%BC%D0%B0%D1%83%D1%8B%D1%82%D0%BE%D0%B2%D0%B0%2C%2038%D0%90%2C%20%D0%90%D0%BB%D0%BC%D0%B0%D1%82%D1%8B" style="color:var(--acc)">Открыть в Google Maps →</a></p></div>
+<div class="map reveal"><iframe src="https://www.openstreetmap.org/export/embed.html?bbox=76.93605,43.32776,76.94805,43.33476&layer=mapnik&marker=43.33126,76.94205" title="Карта" referrerpolicy="no-referrer-when-downgrade"></iframe></div></div></section>
+<section style="padding-top:0"><div class="wrap"><div class="band reveal"><div><h2>Нужен сервис?</h2><p>Напишите в WhatsApp или позвоните — подскажем и запишем.</p></div><a class="btn" href="https://wa.me/77474101462?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%28Atom%20Service%29"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.4-3c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.7 0 .5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.9-.8Z"/></svg>Написать в WhatsApp</a></div></div></section>
+<footer><div class="wrap"><div>Демо от <a href="../studio/" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Tynys Studio · Тыныс</a></div><div>© Atom Service · Алматы</div><div>+7 747 410-14-62</div>
+<div class="demo">Демо-версия сайта, подготовлена как пример. Фотографии — стоковые изображения, данные собраны из открытых источников (2ГИС, Яндекс Карты) и могут быть неточными.</div></div></footer>
+<a class="fab" href="https://wa.me/77474101462?text=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%20%D0%A5%D0%BE%D1%87%D1%83%20%D0%B7%D0%B0%D0%BF%D0%B8%D1%81%D0%B0%D1%82%D1%8C%D1%81%D1%8F%20%28Atom%20Service%29" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2c-1.5 0-3-.4-4.3-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.4-3c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2s.9 2.5 1.1 2.7c.1.2 1.9 2.9 4.6 4 .6.3 1.1.4 1.5.6.6.2 1.2.2 1.7 0 .5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.1-1.2l-.9-.8Z"/></svg></a>
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach((el,i)=>{el.style.transitionDelay=(i%4)*80+'ms';io.observe(el)});
+const hd=document.querySelector('.nav');addEventListener('scroll',()=>hd.classList.toggle('scrolled',scrollY>30),{passive:true});
+</script></body></html>
